@@ -1,0 +1,28 @@
+{
+  "releases": [
+    {
+      "name": "Obejrzyj.to",
+      "publisher": "4zjata",
+      "version": "0.1.0",
+      "description": "Filmy i seriale z Obejrzyj.to. Obsługuje odtwarzacz Vidneo, ścieżki audio i napisy.",
+      "tags": [
+        "movies",
+        "shows",
+        "stream"
+      ],
+      "languages": [
+        "pl"
+      ],
+      "sdk": "^1.0.0",
+      "pluginId": "fanfilm.obejrzyjto",
+      "notes": "Pierwsza wersja. Filmy, sezony, odcinki i Vidneo HLS.",
+      "capabilities": [
+        "source"
+      ],
+      "url": "https://raw.githubusercontent.com/4zjata/a955cce7e2ef60f49361/main/zips/fanfilm.obejrzyjto-0.1.0.zip",
+      "icon": "https://raw.githubusercontent.com/4zjata/a955cce7e2ef60f49361/main/icons/fanfilm.obejrzyjto.svg",
+      "digest": "0446a711cb37a5dcb288d47cfe5efe6d0283ba8c2f5d91a116044c55297857fd"
+    }
+  ],
+  "publisher": "4zjata"
+}
